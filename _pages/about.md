@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am the Kautz-Uible Assistant Professor of Economics at the University of Cincinnati, Director of the Cryptoeconomics Lab, and Academic Director for the Kautz-Uible Economics Institute. I earned my PhD in Economics from the University of Notre Dame.
+I am the Kautz-Uible Associate Professor of Economics at the University of Cincinnati, Director of the Cryptoeconomics Lab, and Academic Director for the Kautz-Uible Economics Institute. I earned my PhD in Economics from the University of Notre Dame.
 
 I take an active role in the community by providing economic insights for news media, serving on nonprofit boards, and engaging with the startup ecosystem. I have won several teaching awards from UC's College of Business, and I have published research in several leading academic journals in the areas of labor economics, public economics, financial literacy, and the economics of education.
 
@@ -22,7 +22,7 @@ My research focuses on:
 
 ## Current Positions
 
-- **Kautz-Uible Assistant Professor of Economics**, University of Cincinnati (2023 - Present)
+- **Kautz-Uible Associate Professor of Economics**, University of Cincinnati (2023 - Present)
 - **Director**, Kautz-Uible Cryptoeconomics Lab (2022 - Present)
 - **Academic Director**, Kautz-Uible Economics Institute (2019 - Present)
 
