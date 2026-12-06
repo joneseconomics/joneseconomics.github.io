@@ -22,7 +22,7 @@ My research focuses on:
 
 ## Current Positions
 
-- **Kautz-Uible Associate Professor of Economics**, University of Cincinnati (2023 - Present)
+- **Kautz-Uible Associate Professor of Economics**, University of Cincinnati (2012 - Present)
 - **Director**, Kautz-Uible Cryptoeconomics Lab (2022 - Present)
 - **Academic Director**, Kautz-Uible Economics Institute (2019 - Present)
 

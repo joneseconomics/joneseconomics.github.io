@@ -26,11 +26,8 @@ redirect_from:
 
 | Position | Institution | Years |
 |----------|-------------|-------|
-| Kautz-Uible Associate Professor of Economics | University of Cincinnati | 2023 - Present |
+| Kautz-Uible Associate Professor of Economics | University of Cincinnati | 2012 - Present |
 | Director, Kautz-Uible Cryptoeconomics Lab | University of Cincinnati | 2022 - Present |
 | Academic Director, Kautz-Uible Economics Institute | University of Cincinnati | 2019 - Present |
-| Associate Professor, Educator of Economics | University of Cincinnati | 2018 - 2023 |
 | Academic Director, MS Applied Economics | University of Cincinnati | 2016 - 2022 |
-| Assistant Professor, Educator of Economics | University of Cincinnati | 2014 - 2018 |
 | Director of Research, Economics Center | University of Cincinnati | 2012 - 2015 |
-| Research Assistant Professor | University of Cincinnati | 2012 - 2014 |
