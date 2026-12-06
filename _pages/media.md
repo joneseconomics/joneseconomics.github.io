@@ -96,7 +96,7 @@ I regularly provide economic commentary and analysis for local and national medi
 - **[Employee recruiting, retention affected by inflation](https://www.morningbrew.com/hr/stories/2022/04/04/inflation-poses-new-challenges-for-recruiting-and-retention).** *Morning Brew*. April 2022.
 - **[Small businesses face challenges](https://www.wcpo.com/money/local-business-news/theres-no-profit-small-businesses-struggling-with-staff-shortages-soaring-prices-face-more-challenges).** *WCPO*. April 2022.
 - **[Inflation could cause consumers to change spending habits](https://www.wcpo.com/news/local-news/inflation-hits-40-year-high-northside-food-pantry-expands-to-meet-demand).** *WCPO*. April 2022.
-- **Columbus area could gain manufacturing jobs as companies combat supply chain disruptions.** *Cincinnati Enquirer*. April 2022.
+- **[Columbus area could gain manufacturing jobs as companies combat supply chain disruptions](https://www.cincinnati.com/story/business/2022/04/28/intel-amgen-semcorp-and-more-factories-returning-ohio/7366087001/).** *Cincinnati Enquirer*. April 2022.
 - **[UC economist says wages can't keep up with inflation](https://www.wcpo.com/money/economist-says-current-wages-arent-keeping-up-with-inflation).** *WCPO*. March 2022.
 - **[How inflation, rising gas prices and the Ukraine conflict is affecting the U.S. economy](https://linknky.com/podcasts/2022/03/15/the-kentucky-side-episode-5/).** *The Kentucky Side Podcast*. March 2022.
 - **[Rising fuel costs take a toll](https://www.wlwt.com/article/cincinnati-drivers-gas-prices-continue-to-climb/39377857).** *WLWT*. March 2022.
