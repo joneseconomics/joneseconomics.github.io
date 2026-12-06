@@ -11,16 +11,6 @@ I am available for speaking engagements on topics including economics, cryptocur
 
 ---
 
-## Recent Speaking Engagements
-
-### 2025
-- **"Bot or Not? How to Tell Who's Really There."** Center for Business Analytics. October 2025.
-- **"Proof-of-person Protocol."** Ohio Cyber Range Institute 7th Annual Symposium. October 2025.
-- **"Commentary on Financial Disclosure Requirements of Cryptocurrency."** Ohio Ethics Commission. August 2025.
-- **"Cryptoeconomics in the AI Economy."** TIGER 21. May 2025.
-
----
-
 ## Speaking Topics
 
 ### For Business Audiences
