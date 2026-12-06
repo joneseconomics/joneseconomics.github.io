@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Michael Jones, PhD"
 title_separator          : "-"
 name                     : &name "Michael Jones"
-description              : &description "Kautz-Uible Assistant Professor of Economics at the University of Cincinnati"
+description              : &description "Kautz-Uible Associate Professor of Economics at the University of Cincinnati"
 url                      : https://www.joneseconomics.com
 baseurl                  : ""
 repository               : "joneseconomics/joneseconomics.github.io"
@@ -23,7 +23,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Michael Jones, PhD"
   pronouns         :
-  bio              : "Kautz-Uible Assistant Professor of Economics, Director of Cryptoeconomics Lab, University of Cincinnati"
+  bio              : "Kautz-Uible Associate Professor of Economics, Director of Cryptoeconomics Lab, University of Cincinnati"
   location         : "Cincinnati, OH"
   employer         : "University of Cincinnati"
   uri              :
