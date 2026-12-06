@@ -42,6 +42,9 @@ Providing fiduciary oversight and ensuring compliance for investment fund operat
 
 Advising on growth strategy and market expansion.
 
+**Regional Data Group**
+(November 2026 - Present)
+
 ### Past Positions
 
 **Providence Bible Fellowship**
